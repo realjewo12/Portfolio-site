@@ -4,6 +4,7 @@
   "description": "A portfolio built to grow. This project documents my transition into Software Architecture, developed iteratively using a real Agile lifecycle — not just as a showcase, but as a working system designed to scale.",
   "main": "index.js",
   "scripts": {
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
