@@ -1,7 +1,7 @@
 {
   "name": "jdibena-site",
   "version": "1.0.0",
-  "description": "",
+  "description": "A portfolio built to grow. This project documents my transition into Software Architecture, developed iteratively using a real Agile lifecycle — not just as a showcase, but as a working system designed to scale.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/realjewo12/JDibena-site/issues"
   },
-  "homepage": "https://github.com/realjewo12/JDibena-site#readme"
+  "homepage": "https://github.com/realjewo12/JDibena-site#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.4"
+  }
 }
