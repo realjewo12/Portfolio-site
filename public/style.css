@@ -306,3 +306,23 @@ nav a, .btn-small, .btn-secondary, button {
     display: inline-block; 
 }
 
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.profile-image-container {
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color, #2b6cb0);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
